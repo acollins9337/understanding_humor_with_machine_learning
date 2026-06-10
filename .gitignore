@@ -1,0 +1,7 @@
+# Large data files
+*.csv
+*.pkl
+*.zip
+
+# VS Code settings
+/.vscode/
